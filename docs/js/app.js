@@ -15,6 +15,8 @@
   }
 
   function init() {
+    var yearEl = document.getElementById('footerYear');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
     window.addEventListener('hashchange', onHashChange);
     document.addEventListener('click', function (e) {
       var back = e.target.closest('[data-back]');
@@ -288,7 +290,6 @@
       '      <div class="detail-meta">' +
       '        <span><i class="fab ' + osIcon(app.os_target) + '"></i> ' + esc(app.os_target) + '</span>' +
       (app.version ? '<span><i class="fas fa-tag"></i> v' + esc(app.version) + '</span>' : '') +
-      '        <span><i class="fas fa-file-archive"></i> ' + esc((app.package || '').split('/').pop()) + '</span>' +
       '      </div>' +
       '    </div>' +
       '  </div>' +
