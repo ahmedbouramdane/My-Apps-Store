@@ -6,7 +6,7 @@
   "os_label": "Android",
   "version": "2.3",
   "developer": "Ahmed BOURAMDANE",
-  "size": 48265005,
+  "size": 18000000,
   "package": "20260907200500_59b346_pkg_my_study_archive.apk",
   "package_url": "/static/files/apps/my-study-archive/20260907200500_59b346_pkg_my_study_archive.apk",
   "icon": "20260907200500_6b519f_icon_logo.png",
@@ -26,5 +26,5 @@
     "20260907200500_3eb6d4_shot5_img1.jpeg"
   ],
   "created": "2026-09-07T20:05:00.660293",
-  "modified": "2026-09-08T16:25:05.570573"
+  "modified": "2026-12-02T22:00:05.570573"
 }
